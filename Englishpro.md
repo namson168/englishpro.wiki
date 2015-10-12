@@ -23,13 +23,9 @@
 * テスト
 
 # データベース定義
-1. ユーザ
+
 [User](https://github.com/namson168/englishpro/wiki/User)
-2. 言葉
 [Word](https://github.com/namson168/englishpro/wiki/Word)
-3. レーション
 [Lession](https://github.com/namson168/englishpro/wiki/Lesson)
-4. テスト
 [Test](https://github.com/namson168/englishpro/wiki/Test)
-5. 問題
 [Problem](https://github.com/namson168/englishpro/wiki/Problem)
