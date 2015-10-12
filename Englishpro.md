@@ -24,8 +24,8 @@
 
 # データベース定義
 
-# [User](https://github.com/namson168/englishpro/wiki/User)
-# [Word](https://github.com/namson168/englishpro/wiki/Word)
-# [Lession](https://github.com/namson168/englishpro/wiki/Lesson)
-# [Test](https://github.com/namson168/englishpro/wiki/Test)
-# [Problem](https://github.com/namson168/englishpro/wiki/Problem)
+* [User](https://github.com/namson168/englishpro/wiki/User)
+* [Word](https://github.com/namson168/englishpro/wiki/Word)
+* [Lession](https://github.com/namson168/englishpro/wiki/Lesson)
+* [Test](https://github.com/namson168/englishpro/wiki/Test)
+* [Problem](https://github.com/namson168/englishpro/wiki/Problem)
